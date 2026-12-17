@@ -2387,7 +2387,19 @@ var _pf=document.getElementById('prepForm');if(_pf)_pf.addEventListener('submit'
       }
     }
   });
-  show(current()||'posing',false);
+  /* ссылка сразу на раздел внутри страницы (например #mn-duo): открыть нужную страницу и прокрутить */
+  (function(){
+    if(current()){show(current(),false);return;}
+    var id=(location.hash||'').replace('#','');
+    var el=id?document.getElementById(id):null;
+    var pg=el?el.closest('.page'):null;
+    if(pg&&pages.indexOf(pg.id)>=0){
+      show(pg.id,false);
+      var jump=function(){el.scrollIntoView();};
+      requestAnimationFrame(jump);
+      window.addEventListener('load',function(){setTimeout(jump,50);});
+    }else{show('posing',false);}
+  })();
 })();
 </script>
 <script>
