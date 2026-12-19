@@ -1466,7 +1466,34 @@ html.promo-over .pr-promo{display:none}
 #training .tp-picker p small{flex-basis:100%}
 #prep .ct-sum .pr-tag{color:#140f07!important;opacity:1!important;font-size:11px!important;line-height:1.2;margin:0 8px 0 0;display:inline-block}
 #prep .ct-sum .pr-old{color:inherit;margin:0}
-</style><style id="vcar-smooth">.vcar-card img[width][height]{height:auto}.vcar-card>a.vcar-zoom{width:100%;display:flex!important;justify-content:center;line-height:0}.vcar-vp{contain:layout paint}.vcar-card{contain:layout paint}</style></head>
+</style><style id="vcar-smooth">.vcar-card img[width][height]{height:auto}.vcar-card>a.vcar-zoom{width:100%;display:flex!important;justify-content:center;line-height:0}.vcar-vp{contain:layout paint}.vcar-card{contain:layout paint}</style><style id="mn-photos">
+#menu .mn-ny-gal{margin:26px 0 30px;display:grid;gap:10px}
+#menu .mn-ny-hero{display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:cover;border:1px solid rgba(217,168,60,.45)}
+#menu .mn-ny-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+#menu .mn-ny-grid img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border:1px solid rgba(217,168,60,.25)}
+@media(min-width:900px){#menu .mn-ny-gal{grid-template-columns:1.35fr 1fr;align-items:stretch}#menu .mn-ny-hero{height:100%;aspect-ratio:auto}#menu .mn-ny-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#menu .mn-ny-grid img{aspect-ratio:1/0.82}}
+@media(max-width:480px){#menu .mn-ny-grid{gap:6px}#menu .mn-ny-gal{gap:6px}}
+#menu .mn-bk-photo{overflow:hidden;background:#0d0a06}
+#menu .mn-bk-photo .mn-bk-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+#menu .mn-bk-photo::after{z-index:1;background:linear-gradient(180deg,rgba(10,8,5,.55) 0%,rgba(10,8,5,.05) 26%,rgba(10,8,5,.05) 30%,rgba(10,8,5,.6) 58%,rgba(10,8,5,.94) 100%)}
+#menu .mn-bk-photo::before{z-index:2}
+#menu .mn-bk-photo>*:not(.mn-bk-img){position:relative;z-index:2}
+#menu .mn-bk-photo .mn-bk-n{position:absolute;filter:drop-shadow(0 2px 6px rgba(0,0,0,.6))}
+#menu .mn-bk-photo b{color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.7)}
+#menu .mn-bk-photo p{color:#e9dcc2}
+#menu .mn-bk-2 .mn-bk-img{object-position:45% 42%}
+#menu .mn-cc-img{display:block;margin:-22px -22px 14px;aspect-ratio:16/9;overflow:hidden;border-bottom:1px solid rgba(217,168,60,.35)}
+#menu .mn-cc-img img{display:block;width:100%;height:100%;object-fit:cover}
+#menu .mn-cc-img-2{display:grid;grid-template-columns:1fr 1fr;aspect-ratio:16/6}
+#menu .mn-cc-img-2 img+img{border-left:1px solid rgba(217,168,60,.45)}
+@media(max-width:760px){#menu .mn-cc-img{margin:-14px -12px 10px;aspect-ratio:4/3}#menu .mn-cc-duo .mn-cc-img{margin:-18px -16px 12px;aspect-ratio:16/7}}
+#menu .mn-book-gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:26px 0 34px}
+#menu .mn-book-gal img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border:1px solid rgba(217,168,60,.35)}
+@media(max-width:760px){#menu .mn-book-gal{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}}
+#menu .mn-pricecard{--mn-px:clamp(24px,3vw,40px);padding-top:0!important;padding-left:var(--mn-px)!important;padding-right:var(--mn-px)!important;overflow:hidden}@media(max-width:760px){#menu .mn-pricecard{--mn-px:18px}}
+#menu .mn-pc-img{display:block;aspect-ratio:16/9;overflow:hidden;margin:0 calc(-1 * var(--mn-px,clamp(24px,3vw,40px))) 22px;border-bottom:1px solid rgba(217,168,60,.4)}
+#menu .mn-pc-img img{display:block;width:100%;height:100%;object-fit:cover}
+</style></head>
 <body>
 <div class="topbar">
 <div class="topbar-in">
@@ -1965,11 +1992,11 @@ html.promo-over .pr-promo{display:none}
 <div class="wrap">
 <h2>Новогодние цены</h2>
 <div class="mn-combo">
-<a class="mn-cc" href="#mn-ny"><span class="mn-cc-tag">−70%</span><b>Новогоднее меню</b><span class="mn-cc-sub">50 рецептов</span><span class="mn-cc-price">3 300 ₸<span class="mn-rub" data-kzt="3300"></span></span><del>11 000 ₸<span class="mn-rub" data-kzt="11000"></span></del><span class="mn-cc-more">Подробнее ↓</span></a>
+<a class="mn-cc" href="#mn-ny"><span class="mn-cc-img"><img src="assets/ny-card.jpg" width="768" height="1024" style="object-position:50% 45%" alt="" loading="lazy" decoding="async"/></span><span class="mn-cc-tag">−70%</span><b>Новогоднее меню</b><span class="mn-cc-sub">50 рецептов</span><span class="mn-cc-price">3 300 ₸<span class="mn-rub" data-kzt="3300"></span></span><del>11 000 ₸<span class="mn-rub" data-kzt="11000"></span></del><span class="mn-cc-more">Подробнее ↓</span></a>
 <span class="mn-op" aria-hidden="true">+</span>
-<a class="mn-cc" href="#mn-book"><span class="mn-cc-tag">−50%</span><b>Книга рецептов</b><span class="mn-cc-sub">110 страниц</span><span class="mn-cc-price">6 500 ₸<span class="mn-rub" data-kzt="6500"></span></span><del>13 000 ₸<span class="mn-rub" data-kzt="13000"></span></del><span class="mn-cc-more">Подробнее ↓</span></a>
+<a class="mn-cc" href="#mn-book"><span class="mn-cc-img"><img src="assets/book-dish-1.jpg" width="960" height="1280" alt="" loading="lazy" decoding="async" style="object-position:45% 50%"/></span><span class="mn-cc-tag">−50%</span><b>Книга рецептов</b><span class="mn-cc-sub">110 страниц</span><span class="mn-cc-price">6 500 ₸<span class="mn-rub" data-kzt="6500"></span></span><del>13 000 ₸<span class="mn-rub" data-kzt="13000"></span></del><span class="mn-cc-more">Подробнее ↓</span></a>
 <span class="mn-op mn-op-eq" aria-hidden="true">=</span>
-<a class="mn-cc mn-cc-duo" href="#mn-duo"><span class="mn-cc-tag">1 + 1 · −63%</span><b>Комплект DUO</b><span class="mn-cc-sub">Обе книги + подарок</span><span class="mn-cc-price">8 900 ₸<span class="mn-rub" data-kzt="8900"></span></span><del>24 000 ₸<span class="mn-rub" data-kzt="24000"></span></del><span class="mn-cc-more">Купить комплект ↓</span></a>
+<a class="mn-cc mn-cc-duo" href="#mn-duo"><span class="mn-cc-img"><img src="assets/duo-card.jpg" width="1400" height="933" alt="" loading="lazy" decoding="async" style="object-position:50% 42%"/></span><span class="mn-cc-tag">1 + 1 · −63%</span><b>Комплект DUO</b><span class="mn-cc-sub">Обе книги + подарок</span><span class="mn-cc-price">8 900 ₸<span class="mn-rub" data-kzt="8900"></span></span><del>24 000 ₸<span class="mn-rub" data-kzt="24000"></span></del><span class="mn-cc-more">Купить комплект ↓</span></a>
 </div>
 </div>
 </section>
@@ -1980,12 +2007,14 @@ html.promo-over .pr-promo{display:none}
 <h2>Новогоднее меню</h2>
 <p class="mn-sub mn-sub-big">50 рецептов для семейного стола</p>
 <p class="lead">Соберите весь новогодний стол из одной книги. Выбирайте то, что любят у вас дома: от праздничных закусок до тортов.</p>
+<div class="mn-ny-gal reveal"><img class="mn-ny-hero" src="assets/ny-table.jpg" width="1400" height="700" alt="Праздничный стол из сборника «Новогоднее меню»" loading="lazy" decoding="async"/><div class="mn-ny-grid"><img src="assets/ny-dish-1.jpg" width="356" height="300" alt="Блюдо из сборника «Новогоднее меню»" loading="lazy" decoding="async"/><img src="assets/ny-dish-2.jpg" width="356" height="300" alt="Блюдо из сборника «Новогоднее меню»" loading="lazy" decoding="async"/><img src="assets/ny-dish-3.jpg" width="356" height="300" alt="Блюдо из сборника «Новогоднее меню»" loading="lazy" decoding="async"/><img src="assets/ny-dish-4.jpg" width="356" height="300" alt="Блюдо из сборника «Новогоднее меню»" loading="lazy" decoding="async"/><img src="assets/ny-dish-5.jpg" width="356" height="300" alt="Блюдо из сборника «Новогоднее меню»" loading="lazy" decoding="async"/><img src="assets/ny-dish-6.jpg" width="356" height="300" alt="Блюдо из сборника «Новогоднее меню»" loading="lazy" decoding="async"/><img src="assets/ny-dish-7.jpg" width="356" height="300" alt="Блюдо из сборника «Новогоднее меню»" loading="lazy" decoding="async"/><img src="assets/ny-dish-8.jpg" width="356" height="300" alt="Блюдо из сборника «Новогоднее меню»" loading="lazy" decoding="async"/></div></div>
 <div class="mn-split">
 <div class="mn-list mn-list-col">
 <div class="mn-item"><span class="mn-num">01</span><b>50 пошаговых рецептов</b><p>Граммовки и расчёт КБЖУ на 100 г.</p></div>
 <div class="mn-item"><span class="mn-num">02</span><b>Мои рекомендации к празднику</b><p>Что приготовить заранее и как 1 января вернуться к привычному питанию без разгрузок.</p></div>
 </div>
 <aside class="mn-card mn-pricecard">
+<span class="mn-pc-img"><img src="assets/ny-card.jpg" width="768" height="1024" alt="" loading="lazy" decoding="async" style="object-position:50% 45%"/></span>
 <div class="mn-card-top"><span class="mn-tag">Новогодняя цена</span><span class="mn-badge">−70%</span></div>
 <div class="mn-price"><del>11 000 ₸<span class="mn-rub" data-kzt="11000"></span></del><strong>3 300 ₸<span class="mn-rub" data-kzt="3300"></span></strong></div>
 <p class="mn-format">PDF-сборник для телефона</p>
@@ -2001,6 +2030,7 @@ html.promo-over .pr-promo{display:none}
 <p class="mn-kicker">02 / Книга рецептов · 2016–2026</p>
 <h2>Вкусные рецепты. <span class="mn-gold">Для любой цели.</span></h2>
 <p class="lead">Авторская книга питания Инны Синделеевой. Десять лет опыта в одной книге рецептов, которые можно адаптировать под ваш рацион.</p>
+<div class="mn-book-gal reveal"><img src="assets/book-dish-1.jpg" width="960" height="1280" alt="Блюдо из книги рецептов VEROINNA" loading="lazy" decoding="async"/><img src="assets/book-dish-2.jpg" width="960" height="1280" alt="Блюдо из книги рецептов VEROINNA" loading="lazy" decoding="async"/><img src="assets/book-dish-3.jpg" width="960" height="1280" alt="Блюдо из книги рецептов VEROINNA" loading="lazy" decoding="async"/><img src="assets/book-dish-4.jpg" width="960" height="1280" alt="Блюдо из книги рецептов VEROINNA" loading="lazy" decoding="async"/></div>
 <div class="mn-split mn-split-book">
 <div class="mn-author-photo"><img alt="Инна Синделеева в спортивной форме" data-src="assets/img-134.jpg" width="1200" height="1800" decoding="async"/></div>
 <div>
@@ -2044,13 +2074,14 @@ html.promo-over .pr-promo{display:none}
 <div class="mn-split">
 <div>
 <div class="mn-books">
-<div class="mn-bk"><span class="mn-bk-n">1</span><b>Новогоднее меню 2027</b><p>50 рецептов для семейного стола</p></div>
+<div class="mn-bk mn-bk-photo"><img class="mn-bk-img" src="assets/ny-cover.jpg" width="768" height="1024" alt="" loading="lazy" decoding="async"/><span class="mn-bk-n">1</span><b>Новогоднее меню 2027</b><p>50 рецептов для семейного стола</p></div>
 <span class="mn-bk-plus" aria-hidden="true">+</span>
-<div class="mn-bk mn-bk-2"><span class="mn-bk-n">1</span><b>Авторская книга рецептов VEROINNA 2016–2026</b><p>Рецепты для любой цели · 110 страниц</p></div>
+<div class="mn-bk mn-bk-2 mn-bk-photo"><img class="mn-bk-img" src="assets/book-dish-1.jpg" width="960" height="1280" alt="" loading="lazy" decoding="async"/><span class="mn-bk-n">1</span><b>Авторская книга рецептов VEROINNA 2016–2026</b><p>Рецепты для любой цели · 110 страниц</p></div>
 </div>
 <div class="mn-gift"><span class="mn-gift-icon" aria-hidden="true">✦</span><span>При покупке комплекта вас ждёт подарок</span></div>
 </div>
 <aside class="mn-card mn-pricecard mn-pricecard-duo">
+<span class="mn-pc-img"><img src="assets/duo-card.jpg" width="1400" height="933" alt="" loading="lazy" decoding="async" style="object-position:50% 42%"/></span>
 <div class="mn-card-top"><span class="mn-tag">Акционная стоимость</span><span class="mn-badge">1 + 1 · −63%</span></div>
 <div class="mn-price"><del>24 000 ₸<span class="mn-rub" data-kzt="24000"></span></del><strong>8 900 ₸<span class="mn-rub" data-kzt="8900"></span></strong></div>
 <p class="mn-save">Экономия: 15 100 ₸<span class="mn-rub" data-kzt="15100"></span></p>
